@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools -->
+
+<svg
+   fill="#000000"
+   height="400"
+   width="400"
+   version="1.1"
+   id="Layer_1"
+   viewBox="0 0 223.428 223.428"
+   xml:space="preserve"
+   sodipodi:docname="alarm-svgrepo-com.svg"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"><defs
+   id="defs6" /><sodipodi:namedview
+   id="namedview6"
+   pagecolor="#ffffff"
+   bordercolor="#000000"
+   borderopacity="0.25"
+   inkscape:showpageshadow="2"
+   inkscape:pageopacity="0.0"
+   inkscape:pagecheckerboard="0"
+   inkscape:deskcolor="#d1d1d1"
+   inkscape:zoom="1.00875"
+   inkscape:cx="399.50434"
+   inkscape:cy="400"
+   inkscape:window-width="1920"
+   inkscape:window-height="1009"
+   inkscape:window-x="-8"
+   inkscape:window-y="-8"
+   inkscape:window-maximized="1"
+   inkscape:current-layer="g5" />
+<g
+   id="g5"
+   transform="matrix(0.53652773,0,0,0.53652773,-28.077768,-8.1615127)">
+			<path
+   d="m 363.55001,233.237 v -30.34 c 0,-48.263 -33.197,-88.766 -78,-99.938 V 72.124 c 0,-13.807 -11.193,-25 -25,-25 -13.807,0 -25,11.193 -25,25 v 30.835 c -44.803,11.172 -78,51.675 -78,99.938 v 30.34 c 0,32.437 -12.886,63.546 -35.822,86.483 -10.082,10.082 -13.098,25.244 -7.642,38.417 5.456,13.172 18.31,21.761 32.568,21.761 h 62.148 c 0,28.579 23.168,51.747 51.747,51.747 28.579,0 51.747,-23.168 51.747,-51.747 h 62.148 c 14.258,0 27.112,-8.589 32.568,-21.761 5.456,-13.173 2.44,-28.335 -7.642,-38.417 -22.935,-22.937 -35.82,-54.046 -35.82,-86.483 z"
+   id="path1" />
+			
+			
+			
+			<g
+   id="g6"
+   transform="matrix(0.79049115,0,0,0.79049115,115.52976,3.1869914)"><path
+     d="m 302.806,67.434 c -7.844,-2.673 -16.364,1.521 -19.035,9.362 -2.671,7.842 1.521,16.364 9.362,19.036 48.616,16.559 74.696,69.582 58.137,118.198 -2.671,7.842 1.52,16.364 9.362,19.035 7.836,2.671 16.363,-1.517 19.035,-9.362 C 401.561,159.428 367.081,89.326 302.806,67.434 Z"
+     id="path4" /><path
+     d="M 428.523,105.788 C 407.576,63.201 371.298,31.32 326.374,16.018 c -7.844,-2.674 -16.364,1.521 -19.035,9.362 -2.671,7.842 1.521,16.364 9.362,19.035 37.34,12.719 67.492,39.217 84.902,74.613 17.41,35.397 19.994,75.454 7.275,112.794 -2.671,7.842 1.521,16.364 9.362,19.035 7.836,2.671 16.363,-1.517 19.035,-9.362 15.303,-44.925 12.195,-93.12 -8.752,-135.707 z"
+     id="path5" /></g>
+		</g>
+</svg>

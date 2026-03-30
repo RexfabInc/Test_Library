@@ -1,0 +1,1433 @@
+Name: Items
+Type: FolderType
+Children:
+- Name: Drive_FacePlate
+  Type: ObjectLibraryItem
+  Children:
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "5b7799f9c61d2c7f04ce947088524099"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+  - Name: Drive_FacePlate
+    Type: FolderType
+    Children:
+    - Name: DialogBox_Drive_FP
+      Id: g=339b6d0f93edc807671ae5eb701446d9
+      Supertype: DialogBox_Template
+      ReferenceType: HasComponent
+      Children:
+      - Class: Reference
+        Target: ns=5;i=519
+        Direction: Forward
+      - Name: Width
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 800.0
+      - Name: Height
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 550.0
+      - Name: Border
+        Type: Rectangle
+      - Name: VerticalLayout1
+        Type: ColumnLayout
+        Children:
+        - Name: Header
+          Type: Panel
+          Children:
+          - Name: Border
+            Type: Rectangle
+          - Name: HorizontalLayout1
+            Type: RowLayout
+            Children:
+            - Name: Logo
+              Type: Panel
+              Children:
+              - Name: Image1
+                Type: Image
+                Children:
+                - Name: Path
+                  Type: BaseDataVariableType
+                  DataType: ResourceUri
+                  Value: "ns=4;%PROJECTDIR%/Rexfab_Logo.png"
+                - Name: Visible
+                  Type: BaseDataVariableType
+                  DataType: Boolean
+                  Value: true
+            - Name: Text
+              Type: Panel
+              Children:
+              - Name: Label1
+                Type: Label
+                Children:
+                - Name: Text
+                  Type: BaseDataVariableType
+                  DataType: LocalizedText
+                  Children:
+                  - Name: DynamicLink
+                    Type: DynamicLink
+                    DataType: NodePath
+                    Value: "../../../../../../Header Text"
+            - Name: Close
+              Type: Panel
+              Children:
+              - Name: Button
+                Type: MomentaryButton
+                Children:
+                - Name: Active
+                  Type: BaseDataVariableType
+                  DataType: Boolean
+                  AccessLevel: Read
+                - Name: MouseClickEventHandler1
+                  Type: EventHandler
+                  Children:
+                  - Name: ListenEventType
+                    Type: PropertyType
+                    DataType: NodeId
+                    Value: "/Types/EventTypes/BaseEventType/MouseEvent/MouseClickEvent"
+                  - Name: MethodsToCall
+                    Type: BaseObjectType
+                    Children:
+                    - Name: MethodContainer1
+                      Type: BaseObjectType
+                      Children:
+                      - Name: ObjectPointer
+                        Type: NodePointer
+                        DataType: NodeId
+                        Children:
+                        - Name: Kind
+                          Type: PropertyType
+                          DataType: NodeId
+                          Value: "/Types/ObjectTypes/BaseObjectType"
+                        - Name: DynamicLink
+                          Type: DynamicLink
+                          DataType: NodePath
+                          Value: "../../../../../../../../..@NodeId"
+                      - Name: Method
+                        Type: BaseDataVariableType
+                        DataType: String
+                        Value: "Close"
+                  - Name: EventArguments
+                    Type: MouseClickEvent
+                    Children:
+                    - Name: EventId
+                      Type: PropertyType
+                      DataType: ByteString
+                    - Name: EventType
+                      Type: PropertyType
+                      DataType: NodeId
+                    - Name: SourceNode
+                      Type: PropertyType
+                      DataType: NodeId
+                    - Name: SourceName
+                      Type: PropertyType
+                      DataType: String
+                    - Name: Time
+                      Type: PropertyType
+                      DataType: UtcTime
+                    - Name: ReceiveTime
+                      Type: PropertyType
+                      DataType: UtcTime
+                    - Name: Message
+                      Type: PropertyType
+                      DataType: LocalizedText
+                    - Name: Severity
+                      Type: PropertyType
+                      DataType: UInt16
+                - Name: Visible
+                  Type: BaseDataVariableType
+                  DataType: Boolean
+                  Value: true
+                  Children:
+                  - Name: DynamicLink
+                    Type: DynamicLink
+                    DataType: NodePath
+                    Value: "../../../../../../Close Button Visible"
+        - Name: Template_Content
+          Type: Panel
+          Children:
+          - Name: NavigationPanel1
+            Type: NavigationPanel
+            Children:
+            - Name: Panels
+              Type: BaseObjectType
+              Children:
+              - Name: Panel1
+                Type: NavigationPanelItem
+                Children:
+                - Name: Title
+                  Type: BaseDataVariableType
+                  DataType: LocalizedText
+                - Name: Panel
+                  Type: NodePointer
+                  DataType: NodeId
+                  Value: "/Objects/Test_Library/Items/Drive_FacePlate/Drive_FacePlate/Drive_FP_Widgets/Drive_FP_Home"
+                  Children:
+                  - Name: Kind
+                    Type: PropertyType
+                    DataType: NodeId
+                    Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item/Container"
+                - Name: ImagePath
+                  Type: BaseDataVariableType
+                  DataType: ResourceUri
+                  ModellingRule: Optional
+                  Value: "ns=4;%PROJECTDIR%/res/Home.svg"
+              - Name: Panel2
+                Type: NavigationPanelItem
+                Children:
+                - Name: Title
+                  Type: BaseDataVariableType
+                  DataType: LocalizedText
+                  Value: {"LocaleId":"en-US","Text":""}
+                - Name: Panel
+                  Type: NodePointer
+                  DataType: NodeId
+                  Value: "/Objects/Test_Library/Items/Drive_FacePlate/Drive_FacePlate/Drive_FP_Widgets/Drive_FP_Fault"
+                  Children:
+                  - Name: Kind
+                    Type: PropertyType
+                    DataType: NodeId
+                    Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item/Container"
+                - Name: ImagePath
+                  Type: BaseDataVariableType
+                  DataType: ResourceUri
+                  ModellingRule: Optional
+                  Value: "ns=4;%PROJECTDIR%/res/Alarm.svg"
+              - Name: Panel3
+                Type: NavigationPanelItem
+                Children:
+                - Name: Title
+                  Type: BaseDataVariableType
+                  DataType: LocalizedText
+                  Value: {"LocaleId":"en-US","Text":""}
+                - Name: Panel
+                  Type: NodePointer
+                  DataType: NodeId
+                  Value: "/Objects/Test_Library/Items/Drive_FacePlate/Drive_FacePlate/Drive_FP_Widgets/Drive_FP_Config"
+                  Children:
+                  - Name: Kind
+                    Type: PropertyType
+                    DataType: NodeId
+                    Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item/Container"
+                - Name: ImagePath
+                  Type: BaseDataVariableType
+                  DataType: ResourceUri
+                  ModellingRule: Optional
+                  Value: "ns=4;%PROJECTDIR%/res/Config.svg"
+              - Name: Panel4
+                Type: NavigationPanelItem
+                Children:
+                - Name: Title
+                  Type: BaseDataVariableType
+                  DataType: LocalizedText
+                  Value: {"LocaleId":"en-US","Text":""}
+                - Name: Panel
+                  Type: NodePointer
+                  DataType: NodeId
+                  Value: "/Objects/Test_Library/Items/Drive_FacePlate/Drive_FacePlate/Drive_FP_Widgets/Drive_FP_Status1"
+                  Children:
+                  - Name: Kind
+                    Type: PropertyType
+                    DataType: NodeId
+                    Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item/Container"
+                - Name: ImagePath
+                  Type: BaseDataVariableType
+                  DataType: ResourceUri
+                  ModellingRule: Optional
+                  Value: "ns=4;%PROJECTDIR%/res/Diagnostic.svg"
+              - Name: Panel5
+                Type: NavigationPanelItem
+                Children:
+                - Name: Title
+                  Type: BaseDataVariableType
+                  DataType: LocalizedText
+                  Value: {"LocaleId":"en-US","Text":""}
+                - Name: Panel
+                  Type: NodePointer
+                  DataType: NodeId
+                  Value: "/Objects/Test_Library/Items/Drive_FacePlate/Drive_FacePlate/Drive_FP_Widgets/Drive_FP_Trend"
+                  Children:
+                  - Name: Kind
+                    Type: PropertyType
+                    DataType: NodeId
+                    Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item/Container"
+                - Name: ImagePath
+                  Type: BaseDataVariableType
+                  DataType: ResourceUri
+                  ModellingRule: Optional
+                  Value: "ns=4;%PROJECTDIR%/res/Trend.svg"
+                - Name: AliasNode
+                  Type: BaseDataVariableType
+                  DataType: NodeId
+                  ValueRank: ScalarOrOneDimension
+                  Value: [{"IdType":0,"Id":0,"Namespace":-1},{"IdType":0,"Id":0,"Namespace":-1},{"IdType":0,"Id":0,"Namespace":-1},{"IdType":0,"Id":0,"Namespace":-1}]
+                  Children:
+                  - Name: DynamicLink_0
+                    Type: DynamicLink
+                    DataType: NodePath
+                    Value: "../../../../../../Trend_Speed_Min@NodeId"
+                    Children:
+                    - Name: ParentElementAccess
+                      Type: BaseVariableType
+                      DataType: ElementAccess
+                      Value: 
+                       {
+                        "TypeId": {
+                         "Id": 313,
+                         "Namespace": 1
+                        },
+                        "Body": {
+                         "ArrayIndex": [0],
+                         "FieldIndexes": []
+                        }
+                       }
+                  - Name: DynamicLink_1
+                    Type: DynamicLink
+                    DataType: NodePath
+                    Value: "../../../../../../Trend_Speed_Max@NodeId"
+                    Children:
+                    - Name: ParentElementAccess
+                      Type: BaseVariableType
+                      DataType: ElementAccess
+                      Value: 
+                       {
+                        "TypeId": {
+                         "Id": 313,
+                         "Namespace": 1
+                        },
+                        "Body": {
+                         "ArrayIndex": [1],
+                         "FieldIndexes": []
+                        }
+                       }
+                  - Name: DynamicLink_2
+                    Type: DynamicLink
+                    DataType: NodePath
+                    Value: "../../../../../../Trend_Load_Min@NodeId"
+                    Children:
+                    - Name: ParentElementAccess
+                      Type: BaseVariableType
+                      DataType: ElementAccess
+                      Value: 
+                       {
+                        "TypeId": {
+                         "Id": 313,
+                         "Namespace": 1
+                        },
+                        "Body": {
+                         "ArrayIndex": [2],
+                         "FieldIndexes": []
+                        }
+                       }
+                  - Name: DynamicLink_3
+                    Type: DynamicLink
+                    DataType: NodePath
+                    Value: "../../../../../../Trend_Load_Max@NodeId"
+                    Children:
+                    - Name: ParentElementAccess
+                      Type: BaseVariableType
+                      DataType: ElementAccess
+                      Value: 
+                       {
+                        "TypeId": {
+                         "Id": 313,
+                         "Namespace": 1
+                        },
+                        "Body": {
+                         "ArrayIndex": [3],
+                         "FieldIndexes": []
+                        }
+                       }
+            - Name: CurrentPanel
+              Type: NodePointer
+              DataType: NodeId
+              AccessLevel: Read
+              Children:
+              - Name: Kind
+                Type: PropertyType
+                DataType: NodeId
+                Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item"
+            - Name: CurrentTabIndex
+              Type: BaseDataVariableType
+              DataType: Int32
+            - Class: Reference
+              Target: ns=5;i=1181
+              Direction: Forward
+            - Class: Reference
+              Target: ns=5;i=1183
+              Direction: Forward
+            - Name: Width
+              Type: BaseVariableType
+              DataType: Size
+              ModellingRule: Optional
+              Value: 300.0
+            - Name: Height
+              Type: BaseVariableType
+              DataType: Size
+              ModellingRule: Optional
+              Value: 300.0
+            - Name: HorizontalAlignment
+              Type: BaseVariableType
+              DataType: HorizontalAlignment
+              ModellingRule: Optional
+              Value: 3
+            - Name: VerticalAlignment
+              Type: BaseVariableType
+              DataType: VerticalAlignment
+              ModellingRule: Optional
+              Value: 3
+            - Name: Style
+              Type: BaseDataVariableType
+              DataType: String
+              ModellingRule: Optional
+              Value: "Light"
+            - Name: TabPosition
+              Type: BaseVariableType
+              DataType: NavigationPanelTabPositionEnum
+              ModellingRule: Optional
+              Value: 2
+            - Name: AttachedPanelLoader
+              Type: NodePointer
+              DataType: NodeId
+              ModellingRule: Optional
+              Children:
+              - Name: Kind
+                Type: PropertyType
+                DataType: NodeId
+                Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item/Container/PanelLoader"
+            - Name: TabWidth
+              Type: BaseDataVariableType
+              DataType: Size
+              ModellingRule: Optional
+              Value: 100.0
+            - Name: TabHeight
+              Type: BaseDataVariableType
+              DataType: Size
+              ModellingRule: Optional
+              Value: 70.0
+      - Name: Header Text
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "0"
+        Children:
+        - Name: StringFormatter1
+          Type: StringFormatter
+          Children:
+          - Name: Format
+            Type: BaseDataVariableType
+            DataType: LocalizedText
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: {"LocaleId":"en-US","Text":"{0} - {1}\n{2}"}
+          - Name: ns=2;Source0
+            Type: BaseDataVariableType
+            DataType: BaseDataType
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Type: DynamicLink
+              DataType: NodePath
+              Children:
+              - Name: DynamicLinkFormatter
+                Type: StringFormatter
+                Children:
+                - Name: Format
+                  Type: BaseDataVariableType
+                  DataType: LocalizedText
+                  ReferenceType: HasParameter
+                  ModellingRule: Optional
+                  Value: {"LocaleId":"","Text":"{0}/Name"}
+                - Name: ns=2;Source0
+                  Type: BaseDataVariableType
+                  DataType: BaseDataType
+                  ReferenceType: HasSource
+                  Children:
+                  - Name: DynamicLink
+                    Type: DynamicLink
+                    DataType: NodePath
+                    Value: "../../../../../../Drive Path Name"
+          - Name: ns=2;Source1
+            Type: BaseDataVariableType
+            DataType: BaseDataType
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Type: DynamicLink
+              DataType: NodePath
+              Children:
+              - Name: DynamicLinkFormatter
+                Type: StringFormatter
+                Children:
+                - Name: Format
+                  Type: BaseDataVariableType
+                  DataType: LocalizedText
+                  ReferenceType: HasParameter
+                  ModellingRule: Optional
+                  Value: {"LocaleId":"","Text":"{0}/DRV/Name"}
+                - Name: ns=2;Source0
+                  Type: BaseDataVariableType
+                  DataType: BaseDataType
+                  ReferenceType: HasSource
+                  Children:
+                  - Name: DynamicLink
+                    Type: DynamicLink
+                    DataType: NodePath
+                    Value: "../../../../../../Drive Path Name"
+          - Name: ns=2;Source2
+            Type: BaseDataVariableType
+            DataType: BaseDataType
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Type: DynamicLink
+              DataType: NodePath
+              Children:
+              - Name: DynamicLinkFormatter
+                Type: StringFormatter
+                Children:
+                - Name: Format
+                  Type: BaseDataVariableType
+                  DataType: LocalizedText
+                  ReferenceType: HasParameter
+                  ModellingRule: Optional
+                  Value: {"LocaleId":"","Text":"{0}/Description"}
+                - Name: ns=2;Source0
+                  Type: BaseDataVariableType
+                  DataType: BaseDataType
+                  ReferenceType: HasSource
+                  Children:
+                  - Name: DynamicLink
+                    Type: DynamicLink
+                    DataType: NodePath
+                    Value: "../../../../../../Drive Path Name"
+      - Name: Close Button Visible
+        Type: BaseDataVariableType
+        DataType: Boolean
+        Value: true
+      - Name: Visible
+        Type: BaseDataVariableType
+        DataType: Boolean
+        Value: true
+      - Name: 'DialogBox Drive - PLC Controller Tags Path'
+        Type: Alias
+        DataType: NodeId
+        Children:
+        - Name: Kind
+          Type: PropertyType
+          DataType: NodeId
+          Value: "/Types/DataTypes/BaseDataType/String"
+      - Name: 'DialogBox Drive - Name'
+        Type: Alias
+        DataType: NodeId
+        Children:
+        - Name: Kind
+          Type: PropertyType
+          DataType: NodeId
+          Value: "/Types/DataTypes/BaseDataType/String"
+      - Name: Drive Path Name
+        Type: BaseDataVariableType
+        DataType: String
+        Description: {"LocaleId":"en-US","Text":"Path + Tag"}
+        Value: "0"
+        Children:
+        - Name: StringFormatter1
+          Type: StringFormatter
+          Children:
+          - Name: Format
+            Type: BaseDataVariableType
+            DataType: LocalizedText
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: {"LocaleId":"en-US","Text":"{0}{1}"}
+          - Name: ns=2;Source0
+            Type: BaseDataVariableType
+            DataType: BaseDataType
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "{DialogBox Drive - PLC Controller Tags Path}"
+          - Name: ns=2;Source1
+            Type: BaseDataVariableType
+            DataType: BaseDataType
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "{DialogBox Drive - Name}"
+      - Name: Trend_Speed_Min
+        Type: BaseDataVariableType
+        DataType: Float
+      - Name: Trend_Speed_Max
+        Type: BaseDataVariableType
+        DataType: Float
+        Children:
+        - Name: DynamicLink
+          Type: DynamicLink
+          DataType: NodePath
+          Children:
+          - Name: DynamicLinkFormatter
+            Type: StringFormatter
+            Children:
+            - Name: Format
+              Type: BaseDataVariableType
+              DataType: LocalizedText
+              ReferenceType: HasParameter
+              ModellingRule: Optional
+              Value: {"LocaleId":"","Text":"{0}/DRV/Ctrl/User/Out/Speed_Max"}
+            - Name: ns=2;Source0
+              Type: BaseDataVariableType
+              DataType: BaseDataType
+              ReferenceType: HasSource
+              Children:
+              - Name: DynamicLink
+                Type: DynamicLink
+                DataType: NodePath
+                Value: "../../../../Drive Path Name"
+      - Name: Trend_Load_Min
+        Type: BaseDataVariableType
+        DataType: Float
+      - Name: Trend_Load_Max
+        Type: BaseDataVariableType
+        DataType: Float
+        Value: 150.0
+    - File: Drive_FP_Widgets/Drive_FP_Widgets.yaml
+    - Name: Version
+      Type: BaseDataVariableType
+      DataType: Float
+      Value: 2.0
+  - Name: TypeDependencyLocations
+    Type: BaseVariableType
+    DataType: TypeLocation
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+    Value: [{"TypeId":{"Id":77,"Namespace":3},"Body":{"nodeClass":8,"browseName":"DialogBox_Template","browsePath":["UI","DialogBox Template"]}},{"TypeId":{"Id":77,"Namespace":3},"Body":{"nodeClass":8,"browseName":"Section_Template","browsePath":["UI","WorkFrame Objects"]}},{"TypeId":{"Id":77,"Namespace":3},"Body":{"nodeClass":8,"browseName":"Ind_Red_Green_Text","browsePath":["UI","Indicator"]}},{"TypeId":{"Id":77,"Namespace":3},"Body":{"nodeClass":8,"browseName":"Ind_Red_Green","browsePath":["UI","Indicator"]}},{"TypeId":{"Id":77,"Namespace":3},"Body":{"nodeClass":8,"browseName":"Ind_Blank_Red_Text","browsePath":["UI","Indicator"]}},{"TypeId":{"Id":77,"Namespace":3},"Body":{"nodeClass":8,"browseName":"Ind_Blank_Red","browsePath":["UI","Indicator"]}},{"TypeId":{"Id":77,"Namespace":3},"Body":{"nodeClass":8,"browseName":"Ind_Green_Red_Text","browsePath":["UI","Indicator"]}},{"TypeId":{"Id":77,"Namespace":3},"Body":{"nodeClass":8,"browseName":"Ind_Green_Red","browsePath":["UI","Indicator"]}},{"TypeId":{"Id":77,"Namespace":3},"Body":{"nodeClass":8,"browseName":"Ind_Blank_Green_Text","browsePath":["UI","Indicator"]}},{"TypeId":{"Id":77,"Namespace":3},"Body":{"nodeClass":8,"browseName":"Ind_Blank_Green","browsePath":["UI","Indicator"]}},{"TypeId":{"Id":77,"Namespace":3},"Body":{"nodeClass":8,"browseName":"Value_Display","browsePath":["UI","Indicator"]}},{"TypeId":{"Id":77,"Namespace":3},"Body":{"nodeClass":8,"browseName":"Value_Display_Format","browsePath":["UI","Indicator"]}},{"TypeId":{"Id":77,"Namespace":3},"Body":{"nodeClass":8,"browseName":"Value_Edit_Vertical","browsePath":["UI","Indicator"]}}]
+- Name: CIPMotion_FacePlate
+  Type: ObjectLibraryItem
+  Children:
+  - Name: LibraryItemGuid
+    Type: BaseDataVariableType
+    DataType: Guid
+    Value: "20af7964696c4db086124b4295cecd15"
+  - Name: LibraryItemVersion
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1
+  - Name: CIPMotion_FacePlate
+    Type: FolderType
+    Description: {"LocaleId":"it-IT","Text":"REV1"}
+    Children:
+    - Name: DialogBox_CIPMotion_FP
+      Id: g=e72abdbaf43b1a621c5eb8a1868d97d8
+      Supertype: DialogBox_Template
+      ReferenceType: HasComponent
+      Children:
+      - Class: Reference
+        Target: ns=5;i=519
+        Direction: Forward
+      - Name: Border
+        Type: Rectangle
+      - Name: VerticalLayout1
+        Type: ColumnLayout
+        Children:
+        - Name: Header
+          Type: Panel
+          Children:
+          - Name: Border
+            Type: Rectangle
+          - Name: HorizontalLayout1
+            Type: RowLayout
+            Children:
+            - Name: Logo
+              Type: Panel
+              Children:
+              - Name: Image1
+                Type: Image
+                Children:
+                - Name: Path
+                  Type: BaseDataVariableType
+                  DataType: ResourceUri
+                  Value: "ns=4;%PROJECTDIR%/Rexfab_Logo.png"
+                - Name: Visible
+                  Type: BaseDataVariableType
+                  DataType: Boolean
+                  Value: true
+            - Name: Text
+              Type: Panel
+              Children:
+              - Name: Label1
+                Type: Label
+                Children:
+                - Name: Text
+                  Type: BaseDataVariableType
+                  DataType: LocalizedText
+                  Children:
+                  - Name: DynamicLink
+                    Type: DynamicLink
+                    DataType: NodePath
+                    Value: "../../../../../../Header Text"
+            - Name: Close
+              Type: Panel
+              Children:
+              - Name: Button
+                Type: MomentaryButton
+                Children:
+                - Name: Active
+                  Type: BaseDataVariableType
+                  DataType: Boolean
+                  AccessLevel: Read
+                - Name: MouseClickEventHandler1
+                  Type: EventHandler
+                  Children:
+                  - Name: ListenEventType
+                    Type: PropertyType
+                    DataType: NodeId
+                    Value: "/Types/EventTypes/BaseEventType/MouseEvent/MouseClickEvent"
+                  - Name: MethodsToCall
+                    Type: BaseObjectType
+                    Children:
+                    - Name: MethodContainer1
+                      Type: BaseObjectType
+                      Children:
+                      - Name: ObjectPointer
+                        Type: NodePointer
+                        DataType: NodeId
+                        Children:
+                        - Name: Kind
+                          Type: PropertyType
+                          DataType: NodeId
+                          Value: "/Types/ObjectTypes/BaseObjectType"
+                        - Name: DynamicLink
+                          Type: DynamicLink
+                          DataType: NodePath
+                          Value: "../../../../../../../../..@NodeId"
+                      - Name: Method
+                        Type: BaseDataVariableType
+                        DataType: String
+                        Value: "Close"
+                  - Name: EventArguments
+                    Type: MouseClickEvent
+                    Children:
+                    - Name: EventId
+                      Type: PropertyType
+                      DataType: ByteString
+                    - Name: EventType
+                      Type: PropertyType
+                      DataType: NodeId
+                    - Name: SourceNode
+                      Type: PropertyType
+                      DataType: NodeId
+                    - Name: SourceName
+                      Type: PropertyType
+                      DataType: String
+                    - Name: Time
+                      Type: PropertyType
+                      DataType: UtcTime
+                    - Name: ReceiveTime
+                      Type: PropertyType
+                      DataType: UtcTime
+                    - Name: Message
+                      Type: PropertyType
+                      DataType: LocalizedText
+                    - Name: Severity
+                      Type: PropertyType
+                      DataType: UInt16
+                - Name: Visible
+                  Type: BaseDataVariableType
+                  DataType: Boolean
+                  Value: true
+                  Children:
+                  - Name: DynamicLink
+                    Type: DynamicLink
+                    DataType: NodePath
+                    Value: "../../../../../../Close Button Visible"
+        - Name: Template_Content
+          Type: Panel
+          Children:
+          - Name: NavigationPanel1
+            Type: NavigationPanel
+            Children:
+            - Name: Panels
+              Type: BaseObjectType
+              Children:
+              - Name: Panel1
+                Type: NavigationPanelItem
+                Children:
+                - Name: Title
+                  Type: BaseDataVariableType
+                  DataType: LocalizedText
+                  Value: {"LocaleId":"en-US","Text":""}
+                - Name: Panel
+                  Type: NodePointer
+                  DataType: NodeId
+                  Value: "/Objects/Test_Library/Items/CIPMotion_FacePlate/CIPMotion_FacePlate/CIPMotion_FP_Widgets/CIPMotion_FP_Home"
+                  Children:
+                  - Name: Kind
+                    Type: PropertyType
+                    DataType: NodeId
+                    Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item/Container"
+                - Name: ImagePath
+                  Type: BaseDataVariableType
+                  DataType: ResourceUri
+                  ModellingRule: Optional
+                  Value: "ns=4;%PROJECTDIR%/res/Home.svg"
+              - Name: Panel2
+                Type: NavigationPanelItem
+                Children:
+                - Name: Title
+                  Type: BaseDataVariableType
+                  DataType: LocalizedText
+                  Value: {"LocaleId":"en-US","Text":""}
+                - Name: Panel
+                  Type: NodePointer
+                  DataType: NodeId
+                  Value: "/Objects/Test_Library/Items/CIPMotion_FacePlate/CIPMotion_FacePlate/CIPMotion_FP_Widgets/CIPMotion_FP_Fault"
+                  Children:
+                  - Name: Kind
+                    Type: PropertyType
+                    DataType: NodeId
+                    Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item/Container"
+                - Name: ImagePath
+                  Type: BaseDataVariableType
+                  DataType: ResourceUri
+                  ModellingRule: Optional
+                  Value: "ns=4;%PROJECTDIR%/res/Alarm.svg"
+              - Name: Panel3
+                Type: NavigationPanelItem
+                Children:
+                - Name: Title
+                  Type: BaseDataVariableType
+                  DataType: LocalizedText
+                  Value: {"LocaleId":"en-US","Text":""}
+                - Name: Panel
+                  Type: NodePointer
+                  DataType: NodeId
+                  Value: "/Objects/Test_Library/Items/CIPMotion_FacePlate/CIPMotion_FacePlate/CIPMotion_FP_Widgets/CIPMotion_FP_Config"
+                  Children:
+                  - Name: Kind
+                    Type: PropertyType
+                    DataType: NodeId
+                    Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item/Container"
+                - Name: ImagePath
+                  Type: BaseDataVariableType
+                  DataType: ResourceUri
+                  ModellingRule: Optional
+                  Value: "ns=4;%PROJECTDIR%/res/Config.svg"
+              - Name: Panel4
+                Type: NavigationPanelItem
+                Children:
+                - Name: Title
+                  Type: BaseDataVariableType
+                  DataType: LocalizedText
+                - Name: Panel
+                  Type: NodePointer
+                  DataType: NodeId
+                  Value: "/Objects/Test_Library/Items/CIPMotion_FacePlate/CIPMotion_FacePlate/CIPMotion_FP_Widgets/CIPMotion_FP_Status"
+                  Children:
+                  - Name: Kind
+                    Type: PropertyType
+                    DataType: NodeId
+                    Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item/Container"
+                - Name: ImagePath
+                  Type: BaseDataVariableType
+                  DataType: ResourceUri
+                  ModellingRule: Optional
+                  Value: "ns=4;%PROJECTDIR%/res/Diagnostic.svg"
+              - Name: Panel5
+                Type: NavigationPanelItem
+                Children:
+                - Name: Title
+                  Type: BaseDataVariableType
+                  DataType: LocalizedText
+                - Name: Panel
+                  Type: NodePointer
+                  DataType: NodeId
+                  Value: "/Objects/Test_Library/Items/CIPMotion_FacePlate/CIPMotion_FacePlate/CIPMotion_FP_Widgets/CIPMotion_FP_Status_Value"
+                  Children:
+                  - Name: Kind
+                    Type: PropertyType
+                    DataType: NodeId
+                    Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item/Container"
+                - Name: ImagePath
+                  Type: BaseDataVariableType
+                  DataType: ResourceUri
+                  ModellingRule: Optional
+                  Value: "ns=4;%PROJECTDIR%/res/Diagnostic.svg"
+              - Name: Panel6
+                Type: NavigationPanelItem
+                Children:
+                - Name: Title
+                  Type: BaseDataVariableType
+                  DataType: LocalizedText
+                - Name: Panel
+                  Type: NodePointer
+                  DataType: NodeId
+                  Value: "/Objects/Test_Library/Items/CIPMotion_FacePlate/CIPMotion_FacePlate/CIPMotion_FP_Widgets/CIPMotion_FP_Trend"
+                  Children:
+                  - Name: Kind
+                    Type: PropertyType
+                    DataType: NodeId
+                    Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item/Container"
+                - Name: ImagePath
+                  Type: BaseDataVariableType
+                  DataType: ResourceUri
+                  ModellingRule: Optional
+                  Value: "ns=4;%PROJECTDIR%/res/Trend.svg"
+                - Name: AliasNode
+                  Type: BaseDataVariableType
+                  DataType: NodeId
+                  ValueRank: ScalarOrOneDimension
+                  Value: [{"IdType":0,"Id":0,"Namespace":-1},{"IdType":0,"Id":0,"Namespace":-1},{"IdType":0,"Id":0,"Namespace":-1},{"IdType":0,"Id":0,"Namespace":-1},{"IdType":0,"Id":0,"Namespace":-1},{"IdType":0,"Id":0,"Namespace":-1}]
+                  Children:
+                  - Name: DynamicLink_0
+                    Type: DynamicLink
+                    DataType: NodePath
+                    Value: "../../../../../../Trend Position Min@NodeId"
+                    Children:
+                    - Name: ParentElementAccess
+                      Type: BaseVariableType
+                      DataType: ElementAccess
+                      Value: 
+                       {
+                        "TypeId": {
+                         "Id": 313,
+                         "Namespace": 1
+                        },
+                        "Body": {
+                         "ArrayIndex": [0],
+                         "FieldIndexes": []
+                        }
+                       }
+                  - Name: DynamicLink_1
+                    Type: DynamicLink
+                    DataType: NodePath
+                    Value: "../../../../../../Trend Position Max@NodeId"
+                    Children:
+                    - Name: ParentElementAccess
+                      Type: BaseVariableType
+                      DataType: ElementAccess
+                      Value: 
+                       {
+                        "TypeId": {
+                         "Id": 313,
+                         "Namespace": 1
+                        },
+                        "Body": {
+                         "ArrayIndex": [1],
+                         "FieldIndexes": []
+                        }
+                       }
+                  - Name: DynamicLink_2
+                    Type: DynamicLink
+                    DataType: NodePath
+                    Value: "../../../../../../Trend Speed Min@NodeId"
+                    Children:
+                    - Name: ParentElementAccess
+                      Type: BaseVariableType
+                      DataType: ElementAccess
+                      Value: 
+                       {
+                        "TypeId": {
+                         "Id": 313,
+                         "Namespace": 1
+                        },
+                        "Body": {
+                         "ArrayIndex": [2],
+                         "FieldIndexes": []
+                        }
+                       }
+                  - Name: DynamicLink_3
+                    Type: DynamicLink
+                    DataType: NodePath
+                    Value: "../../../../../../Trend Speed Max@NodeId"
+                    Children:
+                    - Name: ParentElementAccess
+                      Type: BaseVariableType
+                      DataType: ElementAccess
+                      Value: 
+                       {
+                        "TypeId": {
+                         "Id": 313,
+                         "Namespace": 1
+                        },
+                        "Body": {
+                         "ArrayIndex": [3],
+                         "FieldIndexes": []
+                        }
+                       }
+                  - Name: DynamicLink_4
+                    Type: DynamicLink
+                    DataType: NodePath
+                    Value: "../../../../../../Trend Torque Min@NodeId"
+                    Children:
+                    - Name: ParentElementAccess
+                      Type: BaseVariableType
+                      DataType: ElementAccess
+                      Value: 
+                       {
+                        "TypeId": {
+                         "Id": 313,
+                         "Namespace": 1
+                        },
+                        "Body": {
+                         "ArrayIndex": [4],
+                         "FieldIndexes": []
+                        }
+                       }
+                  - Name: DynamicLink_5
+                    Type: DynamicLink
+                    DataType: NodePath
+                    Value: "../../../../../../Trend Torque Max@NodeId"
+                    Children:
+                    - Name: ParentElementAccess
+                      Type: BaseVariableType
+                      DataType: ElementAccess
+                      Value: 
+                       {
+                        "TypeId": {
+                         "Id": 313,
+                         "Namespace": 1
+                        },
+                        "Body": {
+                         "ArrayIndex": [5],
+                         "FieldIndexes": []
+                        }
+                       }
+            - Name: CurrentPanel
+              Type: NodePointer
+              DataType: NodeId
+              AccessLevel: Read
+              Children:
+              - Name: Kind
+                Type: PropertyType
+                DataType: NodeId
+                Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item"
+            - Name: CurrentTabIndex
+              Type: BaseDataVariableType
+              DataType: Int32
+            - Class: Reference
+              Target: ns=5;i=1181
+              Direction: Forward
+            - Class: Reference
+              Target: ns=5;i=1183
+              Direction: Forward
+            - Name: Width
+              Type: BaseVariableType
+              DataType: Size
+              ModellingRule: Optional
+              Value: 300.0
+            - Name: Height
+              Type: BaseVariableType
+              DataType: Size
+              ModellingRule: Optional
+              Value: 300.0
+            - Name: HorizontalAlignment
+              Type: BaseVariableType
+              DataType: HorizontalAlignment
+              ModellingRule: Optional
+              Value: 3
+            - Name: VerticalAlignment
+              Type: BaseVariableType
+              DataType: VerticalAlignment
+              ModellingRule: Optional
+              Value: 3
+            - Name: Style
+              Type: BaseDataVariableType
+              DataType: String
+              ModellingRule: Optional
+              Value: "Light"
+            - Name: TabPosition
+              Type: BaseVariableType
+              DataType: NavigationPanelTabPositionEnum
+              ModellingRule: Optional
+              Value: 2
+            - Name: AttachedPanelLoader
+              Type: NodePointer
+              DataType: NodeId
+              ModellingRule: Optional
+              Children:
+              - Name: Kind
+                Type: PropertyType
+                DataType: NodeId
+                Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item/Container/PanelLoader"
+            - Name: TabWidth
+              Type: BaseDataVariableType
+              DataType: Size
+              ModellingRule: Optional
+              Value: 100.0
+            - Name: TabHeight
+              Type: BaseDataVariableType
+              DataType: Size
+              ModellingRule: Optional
+              Value: 70.0
+      - Name: Header Text
+        Type: BaseDataVariableType
+        DataType: String
+        Value: "0"
+        Children:
+        - Name: StringFormatter1
+          Type: StringFormatter
+          Children:
+          - Name: Format
+            Type: BaseDataVariableType
+            DataType: LocalizedText
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: {"LocaleId":"en-US","Text":"{0} - {1}\n{2}"}
+          - Name: ns=2;Source0
+            Type: BaseDataVariableType
+            DataType: BaseDataType
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Type: DynamicLink
+              DataType: NodePath
+              Children:
+              - Name: DynamicLinkFormatter
+                Type: StringFormatter
+                Children:
+                - Name: Format
+                  Type: BaseDataVariableType
+                  DataType: LocalizedText
+                  ReferenceType: HasParameter
+                  ModellingRule: Optional
+                  Value: {"LocaleId":"","Text":"{0}/Name"}
+                - Name: ns=2;Source0
+                  Type: BaseDataVariableType
+                  DataType: BaseDataType
+                  ReferenceType: HasSource
+                  Children:
+                  - Name: DynamicLink
+                    Type: DynamicLink
+                    DataType: NodePath
+                    Value: "../../../../../../CIPMotion Path Name"
+          - Name: ns=2;Source1
+            Type: BaseDataVariableType
+            DataType: BaseDataType
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Type: DynamicLink
+              DataType: NodePath
+              Children:
+              - Name: DynamicLinkFormatter
+                Type: StringFormatter
+                Children:
+                - Name: Format
+                  Type: BaseDataVariableType
+                  DataType: LocalizedText
+                  ReferenceType: HasParameter
+                  ModellingRule: Optional
+                  Value: {"LocaleId":"","Text":"{0}/DRV/Name"}
+                - Name: ns=2;Source0
+                  Type: BaseDataVariableType
+                  DataType: BaseDataType
+                  ReferenceType: HasSource
+                  Children:
+                  - Name: DynamicLink
+                    Type: DynamicLink
+                    DataType: NodePath
+                    Value: "../../../../../../CIPMotion Path Name"
+          - Name: ns=2;Source2
+            Type: BaseDataVariableType
+            DataType: BaseDataType
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Type: DynamicLink
+              DataType: NodePath
+              Children:
+              - Name: DynamicLinkFormatter
+                Type: StringFormatter
+                Children:
+                - Name: Format
+                  Type: BaseDataVariableType
+                  DataType: LocalizedText
+                  ReferenceType: HasParameter
+                  ModellingRule: Optional
+                  Value: {"LocaleId":"","Text":"{0}/Description"}
+                - Name: ns=2;Source0
+                  Type: BaseDataVariableType
+                  DataType: BaseDataType
+                  ReferenceType: HasSource
+                  Children:
+                  - Name: DynamicLink
+                    Type: DynamicLink
+                    DataType: NodePath
+                    Value: "../../../../../../CIPMotion Path Name"
+      - Name: Close Button Visible
+        Type: BaseDataVariableType
+        DataType: Boolean
+        Value: true
+      - Name: Visible
+        Type: BaseDataVariableType
+        DataType: Boolean
+        Value: true
+      - Name: Width
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 900.0
+      - Name: 'DialogBox CIPMotion - PLC Controller Tags Path'
+        Type: Alias
+        DataType: NodeId
+        Children:
+        - Name: Kind
+          Type: PropertyType
+          DataType: NodeId
+          Value: "/Types/DataTypes/BaseDataType/String"
+      - Name: 'DialogBox CIPMotion - Name'
+        Type: Alias
+        DataType: NodeId
+        Children:
+        - Name: Kind
+          Type: PropertyType
+          DataType: NodeId
+          Value: "/Types/DataTypes/BaseDataType/String"
+      - Name: CIPMotion Path Name
+        Type: BaseDataVariableType
+        DataType: String
+        Description: {"LocaleId":"en-US","Text":"Path + Name"}
+        Value: "0"
+        Children:
+        - Name: StringFormatter1
+          Type: StringFormatter
+          Children:
+          - Name: Format
+            Type: BaseDataVariableType
+            DataType: LocalizedText
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: {"LocaleId":"en-US","Text":"{0}{1}"}
+          - Name: ns=2;Source0
+            Type: BaseDataVariableType
+            DataType: BaseDataType
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "{DialogBox CIPMotion - PLC Controller Tags Path}"
+          - Name: ns=2;Source1
+            Type: BaseDataVariableType
+            DataType: BaseDataType
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "{DialogBox CIPMotion - Name}"
+      - Name: Height
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 700.0
+      - Name: Trend Position Min
+        Type: BaseDataVariableType
+        DataType: Float
+        Value: -1000.0
+        Children:
+        - Name: DynamicLink
+          Type: DynamicLink
+          DataType: NodePath
+          Children:
+          - Name: DynamicLinkFormatter
+            Type: StringFormatter
+            Children:
+            - Name: Format
+              Type: BaseDataVariableType
+              DataType: LocalizedText
+              ReferenceType: HasParameter
+              ModellingRule: Optional
+              Value: {"LocaleId":"","Text":"{0}Config/{1}/Gen/Position_Min"}
+            - Name: ns=2;Source0
+              Type: BaseDataVariableType
+              DataType: BaseDataType
+              ReferenceType: HasSource
+              Children:
+              - Name: DynamicLink
+                Type: DynamicLink
+                DataType: NodePath
+                Value: "../../../../DialogBox CIPMotion - PLC Controller Tags Path"
+            - Name: ns=2;Source1
+              Type: BaseDataVariableType
+              DataType: BaseDataType
+              ReferenceType: HasSource
+              Children:
+              - Name: DynamicLink
+                Type: DynamicLink
+                DataType: NodePath
+                Value: "../../../../DialogBox CIPMotion - Name"
+      - Name: Trend Position Max
+        Type: BaseDataVariableType
+        DataType: Float
+        Value: 1000.0
+        Children:
+        - Name: DynamicLink
+          Type: DynamicLink
+          DataType: NodePath
+          Children:
+          - Name: DynamicLinkFormatter
+            Type: StringFormatter
+            Children:
+            - Name: Format
+              Type: BaseDataVariableType
+              DataType: LocalizedText
+              ReferenceType: HasParameter
+              ModellingRule: Optional
+              Value: {"LocaleId":"","Text":"{0}Config/{1}/Gen/Position_Max"}
+            - Name: ns=2;Source0
+              Type: BaseDataVariableType
+              DataType: BaseDataType
+              ReferenceType: HasSource
+              Children:
+              - Name: DynamicLink
+                Type: DynamicLink
+                DataType: NodePath
+                Value: "../../../../DialogBox CIPMotion - PLC Controller Tags Path"
+            - Name: ns=2;Source1
+              Type: BaseDataVariableType
+              DataType: BaseDataType
+              ReferenceType: HasSource
+              Children:
+              - Name: DynamicLink
+                Type: DynamicLink
+                DataType: NodePath
+                Value: "../../../../DialogBox CIPMotion - Name"
+      - Name: Trend Speed Min
+        Type: BaseDataVariableType
+        DataType: Float
+        Value: -1000.0
+        Children:
+        - Name: ExpressionEvaluator1
+          Type: ExpressionEvaluator
+          Children:
+          - Name: Expression
+            Type: BaseDataVariableType
+            DataType: String
+            ReferenceType: HasParameter
+            ModellingRule: Optional
+            Value: "-{0}"
+          - Name: ns=2;Source0
+            Type: BaseDataVariableType
+            DataType: BaseDataType
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Type: DynamicLink
+              DataType: NodePath
+              Children:
+              - Name: DynamicLinkFormatter
+                Type: StringFormatter
+                Children:
+                - Name: Format
+                  Type: BaseDataVariableType
+                  DataType: LocalizedText
+                  ReferenceType: HasParameter
+                  ModellingRule: Optional
+                  Value: {"LocaleId":"","Text":"{0}/Speed_Max"}
+                - Name: ns=2;Source0
+                  Type: BaseDataVariableType
+                  DataType: BaseDataType
+                  ReferenceType: HasSource
+                  Children:
+                  - Name: DynamicLink
+                    Type: DynamicLink
+                    DataType: NodePath
+                    Value: "../../../../../../CIPMotion Path Name"
+      - Name: Trend Speed Max
+        Type: BaseDataVariableType
+        DataType: Float
+        Value: 1000.0
+        Children:
+        - Name: DynamicLink
+          Type: DynamicLink
+          DataType: NodePath
+          Children:
+          - Name: DynamicLinkFormatter
+            Type: StringFormatter
+            Children:
+            - Name: Format
+              Type: BaseDataVariableType
+              DataType: LocalizedText
+              ReferenceType: HasParameter
+              ModellingRule: Optional
+              Value: {"LocaleId":"","Text":"{0}/Speed_Max"}
+            - Name: ns=2;Source0
+              Type: BaseDataVariableType
+              DataType: BaseDataType
+              ReferenceType: HasSource
+              Children:
+              - Name: DynamicLink
+                Type: DynamicLink
+                DataType: NodePath
+                Value: "../../../../CIPMotion Path Name"
+      - Name: Trend Torque Min
+        Type: BaseDataVariableType
+        DataType: Float
+        Value: -100.0
+        Children:
+        - Name: DynamicLink
+          Type: DynamicLink
+          DataType: NodePath
+          Children:
+          - Name: DynamicLinkFormatter
+            Type: StringFormatter
+            Children:
+            - Name: Format
+              Type: BaseDataVariableType
+              DataType: LocalizedText
+              ReferenceType: HasParameter
+              ModellingRule: Optional
+              Value: {"LocaleId":"","Text":"{0}/TorqueLimitNegative_Max"}
+            - Name: ns=2;Source0
+              Type: BaseDataVariableType
+              DataType: BaseDataType
+              ReferenceType: HasSource
+              Children:
+              - Name: DynamicLink
+                Type: DynamicLink
+                DataType: NodePath
+                Value: "../../../../CIPMotion Path Name"
+      - Name: Trend Torque Max
+        Type: BaseDataVariableType
+        DataType: Float
+        Value: 100.0
+        Children:
+        - Name: DynamicLink
+          Type: DynamicLink
+          DataType: NodePath
+          Children:
+          - Name: DynamicLinkFormatter
+            Type: StringFormatter
+            Children:
+            - Name: Format
+              Type: BaseDataVariableType
+              DataType: LocalizedText
+              ReferenceType: HasParameter
+              ModellingRule: Optional
+              Value: {"LocaleId":"","Text":"{0}/TorqueLimitPositive_Max"}
+            - Name: ns=2;Source0
+              Type: BaseDataVariableType
+              DataType: BaseDataType
+              ReferenceType: HasSource
+              Children:
+              - Name: DynamicLink
+                Type: DynamicLink
+                DataType: NodePath
+                Value: "../../../../CIPMotion Path Name"
+    - File: CIPMotion_FP_Widgets/CIPMotion_FP_Widgets.yaml
+  - Name: ns=3;TypeDependencyLocations
+    Type: BaseVariableType
+    DataType: TypeLocation
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+    Value: [{"TypeId":{"Id":77,"Namespace":3},"Body":{"nodeClass":8,"browseName":"DialogBox_Template","browsePath":["UI","DialogBox Template"]}},{"TypeId":{"Id":77,"Namespace":3},"Body":{"nodeClass":8,"browseName":"Section_Template","browsePath":["UI","WorkFrame Objects"]}},{"TypeId":{"Id":77,"Namespace":3},"Body":{"nodeClass":8,"browseName":"Ind_Red_Green_Text","browsePath":["UI","Indicator"]}},{"TypeId":{"Id":77,"Namespace":3},"Body":{"nodeClass":8,"browseName":"Ind_Red_Green","browsePath":["UI","Indicator"]}},{"TypeId":{"Id":77,"Namespace":3},"Body":{"nodeClass":8,"browseName":"Ind_Blank_Red_Text","browsePath":["UI","Indicator"]}},{"TypeId":{"Id":77,"Namespace":3},"Body":{"nodeClass":8,"browseName":"Ind_Blank_Red","browsePath":["UI","Indicator"]}},{"TypeId":{"Id":77,"Namespace":3},"Body":{"nodeClass":8,"browseName":"Ind_Green_Red_Text","browsePath":["UI","Indicator"]}},{"TypeId":{"Id":77,"Namespace":3},"Body":{"nodeClass":8,"browseName":"Ind_Green_Red","browsePath":["UI","Indicator"]}},{"TypeId":{"Id":77,"Namespace":3},"Body":{"nodeClass":8,"browseName":"Ind_Blank_Green_Text","browsePath":["UI","Indicator"]}},{"TypeId":{"Id":77,"Namespace":3},"Body":{"nodeClass":8,"browseName":"Ind_Blank_Green","browsePath":["UI","Indicator"]}},{"TypeId":{"Id":77,"Namespace":3},"Body":{"nodeClass":8,"browseName":"Ind_Yellow_Green_Text","browsePath":["UI","Indicator"]}},{"TypeId":{"Id":77,"Namespace":3},"Body":{"nodeClass":8,"browseName":"Ind_Yellow_Green","browsePath":["UI","Indicator"]}},{"TypeId":{"Id":77,"Namespace":3},"Body":{"nodeClass":8,"browseName":"Value_Display_Format","browsePath":["UI","Indicator"]}},{"TypeId":{"Id":77,"Namespace":3},"Body":{"nodeClass":8,"browseName":"Value_Display","browsePath":["UI","Indicator"]}},{"TypeId":{"Id":77,"Namespace":3},"Body":{"nodeClass":8,"browseName":"Value_Edit_Vertical","browsePath":["UI","Indicator"]}},{"TypeId":{"Id":77,"Namespace":3},"Body":{"nodeClass":8,"browseName":"Ind_Blank_Yellow_Text","browsePath":["UI","Indicator"]}},{"TypeId":{"Id":77,"Namespace":3},"Body":{"nodeClass":8,"browseName":"Ind_Blank_Yellow","browsePath":["UI","Indicator"]}}]
